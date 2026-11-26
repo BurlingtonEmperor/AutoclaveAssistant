@@ -1,0 +1,1 @@
+llama-server.exe -m models\gemma-2b.gguf --port 8080

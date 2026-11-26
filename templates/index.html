@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+      Autoclave Assistant
+    </title>
+
+    <link href="{{ url_for('static', filename='style.css' )}}" type="text/css" rel="stylesheet" />
+    <!-- <link href="{{ url_for('static', filename='scrollbar.css' )}}" type="text/css" rel="stylesheet" /> -->
+  </head>
+  <body>
+    <div id="navbar">
+      <span id="program-title">Autoclave Assistant</span>
+    </div>
+    <div id="console-frame">
+      <div class="console-output" id="c-out"></div>
+    </div>
+    <div class="console-input">
+      <span id="mov-left-ci">>: <input type="text" id="user-input" class="text-input" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"/></span>
+    </div>
+
+    <script src="{{ url_for('static', filename='index.js' )}}"></script>
+  </body>
+</html>
